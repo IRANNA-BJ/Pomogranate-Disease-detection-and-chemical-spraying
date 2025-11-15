@@ -1,0 +1,46 @@
+{
+  "camera": {
+    "mobile_ip": "10.121.79.26",
+    "mobile_port": 8080,
+    "resolution": [640, 480],
+    "fps": 15,
+    "fallback_enabled": true,
+    "camera_type": "mobile"
+  },
+  "detection": {
+    "confidence_threshold": 0.7,
+    "detection_interval": 2.0,
+    "spray_duration": 6.0,
+    "spray_delay": 1.0,
+    "save_detections": true
+  },
+  "gpio": {
+    "motor_pins": {
+      "IN1": 17,
+      "IN2": 27,
+      "IN3": 22,
+      "IN4": 23
+    },
+    "relay_pin": 24,
+    "ena_pin": null,
+    "enb_pin": null,
+    "ultrasonic_pins": {
+      "trig": 5,
+      "echo": 6
+    },
+    "servo_pin": 12
+  },
+  "movement": {
+    "forward_time": 5.0,
+    "turn_time": 2.0,
+    "pause_time": 1.0
+  },
+  "field_settings": {
+    "field_name": "Agricultural Field",
+    "crop_type": "Fruit Trees",
+    "operator": "Agricultural Robot",
+    "auto_spray": true,
+    "log_level": "INFO",
+    "field_mode": true
+  }
+}
